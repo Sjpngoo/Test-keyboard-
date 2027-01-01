@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Việt Voice Float</string>
+    <string name="accessibility_description">Cho phép Việt Voice Float chèn văn bản nhận dạng vào ô đang được chọn.</string>
+</resources>
